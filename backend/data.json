@@ -1,0 +1,46 @@
+{
+  "users": [
+    {
+      "id": "1767388283637",
+      "fullName": "moan",
+      "email": "moan@gmail.com",
+      "password": "$2a$10$ot7Hj.gMpE6IaZYV4IBVo.vyPuAP8Izead1awTumB46YKz7GzenD6",
+      "userType": "patient",
+      "isProfileComplete": false,
+      "createdAt": "2026-01-02T21:11:23.637Z"
+    },
+    {
+      "id": "1767389251985",
+      "fullName": "rock",
+      "email": "rock@gmail.com",
+      "password": "$2a$10$ZBnOGtlNhRe.XR2Q0IAFqemzUnMwMf4qI6lJQ.NQF66wTy04JcHvq",
+      "userType": "therapist",
+      "licenseNumber": "4658-7898",
+      "specialization": "Masters in psychology",
+      "yearsOfExperience": 3,
+      "isProfileComplete": false,
+      "createdAt": "2026-01-02T21:27:31.986Z"
+    },
+    {
+      "id": "1767437776461",
+      "fullName": "wayne",
+      "email": "wayne@gmail.com",
+      "password": "$2a$10$WoEe2gC.CkNbT6eK/.t7ju4z6GCM6qdObAfKRcQ0mjo8hs9BaB1Ie",
+      "userType": "therapist",
+      "licenseNumber": "8945-7865",
+      "specialization": "Bachelors in mental health",
+      "yearsOfExperience": 5,
+      "isProfileComplete": false,
+      "createdAt": "2026-01-03T10:56:16.461Z"
+    },
+    {
+      "id": "1767438035338",
+      "fullName": "smith",
+      "email": "smith@gmail.com",
+      "password": "$2a$10$aACH3/IGyQbELtw76LXv0OVm6H5vSsdn2LWiwDlgOj0vtQIJ1JsUq",
+      "userType": "patient",
+      "isProfileComplete": false,
+      "createdAt": "2026-01-03T11:00:35.338Z"
+    }
+  ]
+}
