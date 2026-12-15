@@ -27,6 +27,7 @@ if (!fs.existsSync(DATA_FILE)) {
 
 // Routes
 app.use('/api/auth', require('./routes/auth'));
+app.use('/api/mona', require('./routes/mona'));
 
 // Basic route
 app.get('/', (req, res) => {

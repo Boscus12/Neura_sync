@@ -12,6 +12,7 @@ import DoctorDashboard from './pages/DoctorDashboard';
 import PatientDashboard from './pages/PatientDashboard';
 import Footer from './components/common/Footer';
 import LoginModal from './components/LoginModal';
+import MonaChat from './components/MonaChat';
 
 // Component to conditionally render header
 const AppContent = () => {
@@ -33,6 +34,7 @@ const AppContent = () => {
             </main>
             <Footer />
             <LoginModal />
+            <MonaChat />
         </div>
     );
 };
